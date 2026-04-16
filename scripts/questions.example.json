@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is retrieval-augmented generation?",
+    "ground_truth": "RAG augments an LLM's input with documents retrieved from an external corpus to ground the model's response in evidence it did not see during training."
+  },
+  {
+    "question": "Why is hybrid retrieval (BM25 + dense) stronger than dense alone?",
+    "ground_truth": "BM25 captures exact lexical matches and rare terms that dense embeddings miss, while dense retrieval captures semantic similarity; fusing the two with reciprocal rank fusion yields better recall than either alone."
+  },
+  {
+    "question": "What does a reranker add to a retrieval pipeline?",
+    "ground_truth": "A cross-encoder reranker scores a query against each retrieved candidate jointly, producing higher-quality top-k ordering than the bi-encoder used for first-stage retrieval at the cost of additional latency."
+  },
+  {
+    "question": "How is faithfulness measured in RAG evaluation?",
+    "ground_truth": "Faithfulness is computed by decomposing the generated answer into atomic claims and checking, via natural language inference, whether each claim is entailed by the retrieved context; the score is the fraction of supported claims."
+  },
+  {
+    "question": "What is context recall?",
+    "ground_truth": "Context recall measures what fraction of the ground-truth answer claims are covered by the retrieved context, via NLI entailment."
+  }
+]

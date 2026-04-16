@@ -1,0 +1,8 @@
+[
+  {"retriever": "bm25",   "reranker": "none",   "provider": "openai",    "model": "gpt-4o-mini"},
+  {"retriever": "dense",  "reranker": "none",   "provider": "openai",    "model": "gpt-4o-mini"},
+  {"retriever": "hybrid", "reranker": "none",   "provider": "openai",    "model": "gpt-4o-mini"},
+  {"retriever": "hybrid", "reranker": "cohere", "provider": "openai",    "model": "gpt-4o-mini"},
+  {"retriever": "hybrid", "reranker": "cohere", "provider": "anthropic", "model": "claude-haiku-4-5-20251001"},
+  {"retriever": "hybrid", "reranker": "cohere", "provider": "gemini",    "model": "gemini-1.5-flash"}
+]
